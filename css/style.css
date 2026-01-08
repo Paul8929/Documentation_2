@@ -1,0 +1,263 @@
+* {
+  padding: 0;
+  margin: 0;
+}
+
+ul {
+  padding-left: 0;
+  list-style: none;
+}
+
+a {
+  text-decoration: none;
+}
+
+
+
+body {
+  font-family: "Roboto", sans-serif;
+  font-size: 20px;
+  color: black;
+  overflow-x: hidden;
+}
+
+code {
+  font-family: "Source Code Pro", sans-serif;
+  background-color: rgb(216, 215, 215);
+  border: 1px solid black;
+  border-radius: 5px;
+  color: rgb(175, 16, 16);
+}
+
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 30px 40px;
+}
+
+.header__language {
+  margin-right: 80px;
+}
+
+.header__nav {
+  flex-grow: 1;
+}
+
+.menu {
+  display: flex;
+  padding-left: 0;
+  list-style: none;
+}
+
+.menu__item {
+  position: relative;
+  margin: 0 10px;
+  color: black;
+}
+
+.menu__item:first-of-type::after {
+  content: "/";
+  position: absolute;
+  top: 0;
+  right: -12px;
+}
+
+.menu__link {
+  color: black;
+}
+
+.main {
+  padding: 30px;
+}
+
+.sid-menu__item {
+  position: relative;
+  margin-bottom: 90px;
+  padding-left: 40px;
+  width: 600px;
+}
+
+.sid-menu__item::before {
+  content: "1";
+  position: absolute;
+  top: 7px;
+  left: 2px;
+}
+
+.sid-menu__item:nth-of-type(2)::before {
+  content: "2";
+}
+
+.sid-menu__item:nth-of-type(3)::before {
+  content: "3";
+}
+
+.sid-menu__item:nth-of-type(4)::before {
+  content: "4";
+}
+
+.sid-menu__link {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: black;
+
+}
+
+h2 {
+  font-size: 36px;
+  font-weight: 700;
+  text-transform: uppercase;
+  color: black;
+  margin-bottom: 50px;
+  position: relative;
+}
+
+.main {
+  display: flex;
+}
+
+section {
+  background: url(../img/background.png) no-repeat;
+  background-position: right center;
+}
+
+h2::before {
+  content: "";
+  position: absolute;
+  top: -20px;
+  width: 80px;
+  border-top: 12px solid black;
+  /* або таким способом */
+  /* height: 12px;
+    background-color: black; */
+}
+
+article {
+  padding-bottom: 100px;
+}
+
+h1 {
+  position: relative;
+  padding-left: 100px;
+}
+
+h1::before {
+  content: "";
+  position: absolute;
+  left: 0px;
+  bottom: 18px;
+  width: 80px;
+  border-top: 12px solid black;
+  /* або таким способом
+    height: 12px;
+    background-color: black; */
+}
+
+.main__2 {
+  padding-left: 40px;
+}
+
+.logo__wrapper {
+  display: flex;
+}
+
+.log_item {
+  transition: all 1s ease-in-out;
+  flex-grow: 1;
+  height: 280px;
+  border-radius: 15px;
+  background-size: cover;
+  background-position: center center;
+  margin: 5px;
+  /* width: 440px; */
+}
+
+.logo__facebook {
+  background-image: url("../img/facebook_white.png");
+}
+
+.logo__facebook:hover {
+  transform: scaleY(-1);
+  background-image: url("../img/facebook_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__instagram {
+  background-image: url("../img/instagram__white.png");
+}
+
+.logo__instagram:hover {
+  transform: scaleY(-1);
+  background-image: url("../img/instagram_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__shopify {
+  background-image: url("../img/shopify_white.png");
+}
+
+.logo__shopify:hover {
+  transform: scaleY(-1);
+  background-image: url("../img/shopify_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__skype {
+  background-image: url("../img/skype_white.png");
+}
+
+.logo__skype:hover {
+  transform: scaleY(-1);
+  background-image: url("../img/skype_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__pinterest {
+  background-image: url("../img/pinterest_white.png");
+}
+
+.logo__pinterest:hover {
+  transform: rotate(720deg);
+  background-image: url("../img/pinterest_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__wix {
+  background-image: url("../img/wix_white.png");
+}
+
+.logo__wix:hover {
+  transform: rotate(720deg);
+  background-image: url("../img/wix_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__saleforce {
+  background-image: url("../img/salesforce_white.png");
+}
+
+.logo__saleforce:hover {
+  transform: rotate(720deg);
+  background-image: url("../img/salesforce_black.png");
+  height: 280px;
+  margin: 5px;
+}
+
+.logo__soundcloud {
+  background-image: url("../img/soundcloud_white.png");
+}
+
+.logo__soundcloud:hover {
+  transform: rotate(720deg);
+  background-image: url("../img/soundcloud_black.png");
+  height: 280px;
+  margin: 5px;
+}
